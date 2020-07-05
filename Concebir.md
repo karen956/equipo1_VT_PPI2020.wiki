@@ -1,4 +1,4 @@
-# Una línea hacía la alegría
+# UNA LINEA HACIA LA ALEGRÍA 
 
 ## Declaración de la situación
 Debido a que nuestra generación presenta conflictos o problemas de convivencia entre los adolescentes y esto les afecta en el aprendizaje. Provoca la disminución de la motivación o el interés, lo que conlleva a un bajo rendimiento de los estudiantes. Ante estas situaciones se busca crear soluciones constructivas acerca del problema, charlas y seguimiento ante todo tener un control en las aulas
